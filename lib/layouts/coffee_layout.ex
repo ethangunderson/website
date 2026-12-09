@@ -7,9 +7,10 @@ defmodule Website.CoffeeLayout do
     ~H"""
     <article class="flex gap-x-5">
       <div class="not-prose flex flex-col gap-y-2 min-w-[250px] max-w-[250px]">
-        <img
+        <.cover
           src={@page[:image]}
           alt={"Cover image for #{@page[:title]}"}
+          label={@page[:roaster]}
           class={"object-cover border-2 border-ink block #{if @page[:type] == "album", do: "aspect-square", else: "aspect-[2/3]"}"}
         />
         <div class="gap-x-2 items-center">
@@ -34,7 +35,7 @@ defmodule Website.CoffeeLayout do
       <div class="prose prose-measure text-base">
         <%= {:safe, render(@inner_content)} %>
         <.brew_recipes recipes={@page[:recipes] || []} />
-        <.rating_display rating={@page[:rating] || 0} />
+        <.rating_display rating={@page[:rating]} />
         <div class="mt-3">
           <div data-peepmetrics-cheers></div>
           <script src="https://peepmetrics.com/cheers.js" data-token="izRiEhBmlc9R0YIFUHqa9" async>

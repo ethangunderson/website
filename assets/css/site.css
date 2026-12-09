@@ -66,4 +66,8 @@
   .prose-measure {
     @apply max-w-[68ch];
   }
+
+  .cover-placeholder {
+    @apply flex items-center justify-center p-3 text-center bg-ink/5 text-muted text-xs font-bold uppercase tracking-widest;
+  }
 }

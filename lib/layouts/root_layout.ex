@@ -39,7 +39,8 @@ defmodule Website.RootLayout do
     })
   end
 
-  defp review_schema(page) do
+  @doc "Review JSON-LD for a coffee or media page; unrated pages carry no reviewRating."
+  def review_schema(page) do
     item =
       %{
         "@type" => "Product",
@@ -70,16 +71,17 @@ defmodule Website.RootLayout do
       "datePublished" => page[:date] && Date.to_iso8601(page.date),
       "url" => "https://www.ethangunderson.com#{page[:permalink]}",
       "reviewBody" => review_body(page[:body]),
-      "reviewRating" => %{
-        "@type" => "Rating",
-        "ratingValue" => page[:rating],
-        "bestRating" => 7,
-        "worstRating" => 1
-      },
+      "reviewRating" => review_rating(page[:rating]),
       "itemReviewed" => item
     }
     |> reject_nil()
     |> Jason.encode!()
+  end
+
+  defp review_rating(nil), do: nil
+
+  defp review_rating(rating) do
+    %{"@type" => "Rating", "ratingValue" => rating, "bestRating" => 7, "worstRating" => 1}
   end
 
   defp offer(page) do
