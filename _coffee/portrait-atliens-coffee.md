@@ -11,5 +11,5 @@ image: /images/coffee/Portrait_ATLiensCoffee.webp
 process: Peach Co-Ferment
 region: Colombia
 roast_level: Medium
-description: "[DESCRIPTION NEEDED]"
+description: "Colombia, peach co-ferment, medium roast. From Portrait."
 ---

@@ -11,5 +11,5 @@ image: /images/coffee/September_DegeMullugetaAnaerobicNatural.webp
 process: Anaerobic Natural
 region: Ethiopia
 roast_level: Light
-description: "[DESCRIPTION NEEDED]"
+description: "Ethiopia, anaerobic natural, light roast. From September Coffee."
 ---

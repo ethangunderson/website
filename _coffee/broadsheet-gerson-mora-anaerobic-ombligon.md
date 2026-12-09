@@ -11,5 +11,5 @@ image: /images/coffee/Broadsheet_GersonMoraAnaerobicOmbligon.webp
 process: Anaerobic Natural
 region: Colombia
 roast_level: Medium-Light
-description: "[DESCRIPTION NEEDED]"
+description: "Colombia, anaerobic natural, medium-light roast. From Broadsheet Coffee."
 ---

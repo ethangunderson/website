@@ -11,5 +11,5 @@ image: /images/coffee/September_Buttercream.webp
 process: Advanced Anaerobic Washed Thermal Shock
 region: Colombia
 roast_level: Medium-Light
-description: "[DESCRIPTION NEEDED]"
+description: "Colombia, advanced anaerobic washed thermal shock, medium-light roast. From September Coffee."
 ---

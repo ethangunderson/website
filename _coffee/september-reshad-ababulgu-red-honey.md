@@ -11,5 +11,5 @@ image: /images/coffee/September_ReshadAbabulguRedHoney.webp
 process: Red Honey
 region: Ethiopia
 roast_level: Light
-description: "[DESCRIPTION NEEDED]"
+description: "Ethiopia, red honey, light roast. From September Coffee."
 ---

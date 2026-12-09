@@ -9,5 +9,5 @@ permalink: /coffee/friedhats-gasharu-intego
 image: /images/coffee/Friedhats_GasharuIntego.webp
 process: Anaerobic Natural
 region: Rwanda
-description: "[DESCRIPTION NEEDED]"
+description: "Rwanda, anaerobic natural. From Friedhats Coffee."
 ---

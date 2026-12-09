@@ -9,5 +9,5 @@ price: "20.00"
 permalink: /coffee/dak-milky-cake
 process: Anaerobic Natural
 region: Colombia
-description: "[DESCRIPTION NEEDED]"
+description: "Colombia, anaerobic natural. From Dak."
 ---

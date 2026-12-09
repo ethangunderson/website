@@ -10,5 +10,5 @@ permalink: /coffee/sk-ivan-solis-candy-natural
 process: Candy Natural
 region: Costa Rica
 roast_level: Light
-description: "[DESCRIPTION NEEDED]"
+description: "Costa Rica, candy natural, light roast. From SK Coffee."
 ---

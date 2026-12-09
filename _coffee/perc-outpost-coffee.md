@@ -9,5 +9,5 @@ price: "33.00"
 permalink: /coffee/perc-outpost-coffee
 image: /images/coffee/PERC_OutpostCoffee.webp
 process: Oxidado
-description: "[DESCRIPTION NEEDED]"
+description: "Oxidado. From PERC Coffee."
 ---

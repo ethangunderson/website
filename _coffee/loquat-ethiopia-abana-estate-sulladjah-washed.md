@@ -10,5 +10,5 @@ permalink: /coffee/loquat-ethiopia-abana-estate-sulladjah-washed
 image: /images/coffee/Loquat_EthiopiaAbanaEstateSulladjahWashed.webp
 process: Washed
 region: Ethiopia
-description: "[DESCRIPTION NEEDED]"
+description: "Ethiopia, washed. From Loquat Coffee."
 ---

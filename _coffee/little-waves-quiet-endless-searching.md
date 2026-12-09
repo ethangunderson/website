@@ -9,5 +9,5 @@ price: "26.99"
 permalink: /coffee/little-waves-quiet-endless-searching
 process: Natural
 region: Thailand
-description: "[DESCRIPTION NEEDED]"
+description: "Thailand, natural. From Little Waves."
 ---

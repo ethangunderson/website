@@ -11,5 +11,5 @@ image: /images/coffee/Broadcast_WilmerCuellarNaturalPapayo.webp
 process: Natural
 region: Colombia
 roast_level: Medium-Light
-description: "[DESCRIPTION NEEDED]"
+description: "Colombia, natural, medium-light roast. From Broadcast."
 ---

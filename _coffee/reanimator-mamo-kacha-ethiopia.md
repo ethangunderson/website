@@ -10,5 +10,5 @@ image: /images/coffee/Reanimator_EthiopiaMamoKacha.webp
 process: Washed
 region: Ethiopia
 roast_level: Light
-description: "[DESCRIPTION NEEDED]"
+description: "Ethiopia, washed, light roast. From Reanimator."
 ---

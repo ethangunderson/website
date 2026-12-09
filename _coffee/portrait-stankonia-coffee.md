@@ -11,5 +11,5 @@ image: /images/coffee/Portrait_StankoniaCoffee.webp
 process: Experimental Natural & Washed
 region: Blend
 roast_level: Medium
-description: "[DESCRIPTION NEEDED]"
+description: "Blend, experimental natural & washed, medium roast. From Portrait."
 ---

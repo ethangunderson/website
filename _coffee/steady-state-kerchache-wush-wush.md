@@ -11,5 +11,5 @@ image: /images/coffee/SteadyState_KerchacheWushWush.webp
 process: Natural
 region: Ethiopia
 roast_level: Medium-Light
-description: "[DESCRIPTION NEEDED]"
+description: "Ethiopia, natural, medium-light roast. From Steady State."
 ---

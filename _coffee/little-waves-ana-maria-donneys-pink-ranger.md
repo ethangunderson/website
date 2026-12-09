@@ -11,5 +11,5 @@ image: /images/coffee/LittleWaves_AnaMariaDonneysPinkRanger.webp
 process: Double Fermentation Honey
 region: Colombia
 roast_level: Light
-description: "[DESCRIPTION NEEDED]"
+description: "Colombia, double fermentation honey, light roast. From Little Waves."
 ---

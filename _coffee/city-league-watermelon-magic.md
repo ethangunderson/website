@@ -11,5 +11,5 @@ image: /images/coffee/CityLeague_WatermelonMagic.webp
 process: Anaerobic Watermelon
 region: Colombia
 roast_level: Light
-description: "[DESCRIPTION NEEDED]"
+description: "Colombia, anaerobic watermelon, light roast. From City League Coffee Roasters."
 ---

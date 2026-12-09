@@ -10,5 +10,5 @@ permalink: /coffee/perc-colombia-andres-cardona-purple-honey
 image: /images/coffee/PERC_ColombiaAndresCardonaPurpleHoney.webp
 process: Purple Honey
 region: Colombia
-description: "[DESCRIPTION NEEDED]"
+description: "Colombia, purple honey. From PERC Coffee."
 ---

@@ -11,5 +11,5 @@ image: /images/coffee/Broadcast_ColombiaDelCampo.webp
 process: Washed
 region: Colombia
 roast_level: Medium
-description: "[DESCRIPTION NEEDED]"
+description: "Colombia, washed, medium roast. From Broadcast."
 ---

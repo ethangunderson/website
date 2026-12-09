@@ -9,5 +9,5 @@ price: "26.00"
 permalink: /coffee/kafiex-jhoan-vergara-pink-bourbon
 process: Washed Thermal Shock
 region: Colombia
-description: "[DESCRIPTION NEEDED]"
+description: "Colombia, washed thermal shock. From Kafiex."
 ---

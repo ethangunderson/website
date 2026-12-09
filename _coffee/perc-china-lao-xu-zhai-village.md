@@ -11,5 +11,5 @@ image: /images/coffee/PERC_ChinaLaoXuZhaiVillage.webp
 process: Natural
 region: China
 roast_level: Medium-Light
-description: "[DESCRIPTION NEEDED]"
+description: "China, natural, medium-light roast. From PERC Coffee."
 ---

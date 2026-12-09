@@ -9,5 +9,5 @@ price: "21.99"
 permalink: /coffee/cerberus-ethiopia-anasora-site
 process: Natural
 region: Ethiopia
-description: "[DESCRIPTION NEEDED]"
+description: "Ethiopia, natural. From Cerberus."
 ---
