@@ -11,10 +11,34 @@ defmodule Website.Component do
     """
   end
 
+  @max_rating 7
+
+  def stars(%{rating: nil} = assigns) do
+    ~H"""
+    <span class="text-muted">Unrated</span>
+    """
+  end
+
+  def stars(assigns) do
+    assigns = assign(assigns, :unearned, @max_rating - assigns.rating)
+
+    ~H"""
+    <span class="text-accent"><%= String.duplicate("★", @rating) %></span><span class="text-muted"><%= String.duplicate("☆", @unearned) %></span>
+    """
+  end
+
+  def rating_display(%{rating: nil} = assigns) do
+    ~H"""
+    <span class="not-prose"><.stars rating={nil} /></span>
+    """
+  end
+
   def rating_display(assigns) do
+    assigns = assign(assigns, :unearned, @max_rating - assigns.rating)
+
     ~H"""
     <span class="relative inline-flex items-baseline gap-1 group not-prose">
-      <span class="text-accent font-mono text-lg tracking-wider" aria-label={"#{@rating} out of 7"}><%= String.duplicate("★", @rating) <> String.duplicate("☆", 7 - @rating) %></span>
+      <span class="text-accent font-mono text-lg tracking-wider" aria-label={"#{@rating} out of 7"}><%= String.duplicate("★", @rating) <> String.duplicate("☆", @unearned) %></span>
       <span class="text-muted text-xs cursor-default select-none leading-none self-center">ⓘ</span>
       <div class="hidden group-hover:block absolute bottom-full left-0 mb-2 w-56 bg-ink text-site-bg text-xs p-3 space-y-1 z-10 pointer-events-none">
         <div><strong>7</strong> — Perfect, must try, life-changing</div>

@@ -41,7 +41,7 @@ defmodule Website.NowPage do
             <h2 class="text-[0.78rem] font-extrabold uppercase tracking-[0.1em] pb-2 border-b-2 border-ink mb-3">Coffee</h2>
             <p class="leading-[1.55]">
               <a href={latest_coffee.permalink} class="underline hover:text-accent transition-colors duration-75"><%= latest_coffee.title %></a>
-              — <%= latest_coffee[:roaster] %> · <span class="text-accent"><%= String.duplicate("★", latest_coffee[:rating]) %></span><span class="text-muted"><%= String.duplicate("☆", 7 - latest_coffee[:rating]) %></span>
+              — <%= latest_coffee[:roaster] %> · <Website.Component.stars rating={latest_coffee[:rating]} />
             </p>
           </section>
         <% end %>

@@ -24,7 +24,7 @@ defmodule Website.MediaLayout do
 
       <div class="prose prose-measure text-base">
         <%= {:safe, render(@inner_content)} %>
-        <.rating_display rating={@page[:rating] || 0} />
+        <.rating_display rating={@page[:rating]} />
         <div class="mt-3">
           <div data-peepmetrics-cheers></div>
           <script src="https://peepmetrics.com/cheers.js" data-token="izRiEhBmlc9R0YIFUHqa9" async>
