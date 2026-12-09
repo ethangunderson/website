@@ -11,5 +11,3 @@ process: Natural
 region: Thailand
 description: "[DESCRIPTION NEEDED]"
 ---
-
-[CONTENT NEEDED]

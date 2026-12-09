@@ -13,5 +13,3 @@ region: Colombia
 roast_level: Light
 description: "[DESCRIPTION NEEDED]"
 ---
-
-[CONTENT NEEDED]

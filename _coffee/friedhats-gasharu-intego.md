@@ -11,5 +11,3 @@ process: Anaerobic Natural
 region: Rwanda
 description: "[DESCRIPTION NEEDED]"
 ---
-
-[CONTENT NEEDED]

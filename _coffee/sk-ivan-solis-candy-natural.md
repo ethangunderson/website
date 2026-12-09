@@ -12,5 +12,3 @@ region: Costa Rica
 roast_level: Light
 description: "[DESCRIPTION NEEDED]"
 ---
-
-[CONTENT NEEDED]

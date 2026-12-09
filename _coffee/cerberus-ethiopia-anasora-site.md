@@ -11,5 +11,3 @@ process: Natural
 region: Ethiopia
 description: "[DESCRIPTION NEEDED]"
 ---
-
-[CONTENT NEEDED]

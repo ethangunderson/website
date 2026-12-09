@@ -11,5 +11,3 @@ process: Washed Thermal Shock
 region: Colombia
 description: "[DESCRIPTION NEEDED]"
 ---
-
-[CONTENT NEEDED]

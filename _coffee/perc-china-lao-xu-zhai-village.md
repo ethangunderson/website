@@ -13,5 +13,3 @@ region: China
 roast_level: Medium-Light
 description: "[DESCRIPTION NEEDED]"
 ---
-
-[CONTENT NEEDED]

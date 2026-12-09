@@ -13,5 +13,3 @@ region: Blend
 roast_level: Medium
 description: "[DESCRIPTION NEEDED]"
 ---
-
-[CONTENT NEEDED]

@@ -12,5 +12,3 @@ process: Washed
 region: Ethiopia
 description: "[DESCRIPTION NEEDED]"
 ---
-
-[CONTENT NEEDED]

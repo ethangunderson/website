@@ -12,5 +12,3 @@ process: Purple Honey
 region: Colombia
 description: "[DESCRIPTION NEEDED]"
 ---
-
-[CONTENT NEEDED]

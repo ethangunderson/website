@@ -12,5 +12,3 @@ region: Ethiopia
 roast_level: Light
 description: "[DESCRIPTION NEEDED]"
 ---
-
-[CONTENT NEEDED]

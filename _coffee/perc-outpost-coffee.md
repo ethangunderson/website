@@ -11,5 +11,3 @@ image: /images/coffee/PERC_OutpostCoffee.webp
 process: Oxidado
 description: "[DESCRIPTION NEEDED]"
 ---
-
-[CONTENT NEEDED]

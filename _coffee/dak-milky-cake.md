@@ -11,5 +11,3 @@ process: Anaerobic Natural
 region: Colombia
 description: "[DESCRIPTION NEEDED]"
 ---
-
-[CONTENT NEEDED]
