@@ -46,9 +46,10 @@ defmodule Website.CoffeeGridPage do
             <%= for post <- posts do %>
               <article class="flex-shrink-0" data-roaster={post[:roaster]} data-rating={post[:rating]}>
                 <a href={post.permalink} class="no-underline">
-                  <img
+                  <Website.Component.cover
                     src={post[:image]}
                     alt={"Image of coffee bag for #{post.title}"}
+                    label={post[:roaster]}
                     class="h-[262px] w-auto object-cover border-2 border-ink block hover:scale-105 aspect-[2/3]"
                   />
                 </a>

@@ -7,9 +7,10 @@ defmodule Website.CoffeeLayout do
     ~H"""
     <article class="flex gap-x-5">
       <div class="not-prose flex flex-col gap-y-2 min-w-[250px] max-w-[250px]">
-        <img
+        <.cover
           src={@page[:image]}
           alt={"Cover image for #{@page[:title]}"}
+          label={@page[:roaster]}
           class={"object-cover border-2 border-ink block #{if @page[:type] == "album", do: "aspect-square", else: "aspect-[2/3]"}"}
         />
         <div class="gap-x-2 items-center">

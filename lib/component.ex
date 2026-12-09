@@ -13,6 +13,23 @@ defmodule Website.Component do
 
   @max_rating 7
 
+  attr :src, :string, default: nil
+  attr :alt, :string, required: true
+  attr :label, :string, default: nil
+  attr :class, :string, default: nil
+
+  def cover(%{src: nil} = assigns) do
+    ~H"""
+    <div role="img" aria-label={@alt} class={["cover-placeholder", @class]}><span><%= @label %></span></div>
+    """
+  end
+
+  def cover(assigns) do
+    ~H"""
+    <img src={@src} alt={@alt} class={@class} />
+    """
+  end
+
   def stars(%{rating: nil} = assigns) do
     ~H"""
     <span class="text-muted">Unrated</span>
